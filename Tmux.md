@@ -1,3 +1,5 @@
+cheatsheet: https://gist.github.com/henrik/1967800
+
 ## Pane Resizing
 
 ```bash
