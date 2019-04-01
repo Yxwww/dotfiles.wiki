@@ -1,3 +1,10 @@
+## Pane Resizing
+
+```bash
+# -x -y for setting the size of the pane
+tmux resize-pane -x 50 -y 30 
+```
+
 ## Copying
 
 Using
